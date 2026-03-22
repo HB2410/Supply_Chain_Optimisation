@@ -1,0 +1,32 @@
+Category,Best_Params,Train_RMSE,Test_RMSE,Train_MAE,Test_MAE
+Accessories,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",4.121801813,4.041514731,3.287519455,3.422252893
+As Seen on  TV!,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",0.659775912,2.824890563,0.527757764,2.109342575
+Baseball & Softball,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",2.335829512,0.848689913,1.790794253,0.76338309
+Boxing & MMA,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",2.009691124,3.156782653,1.522144318,2.604484081
+Camping & Hiking,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",3.595081647,3.762320434,2.880338907,3.183508635
+Cardio Equipment,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 0.1}",11.47096568,13.20222873,9.19000721,10.37016869
+Cleats,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",15.46464296,18.82517158,12.33160973,15.22607231
+Electronics,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",5.929881458,5.901619201,4.674788475,4.887731075
+Fishing,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",3.986090556,5.469359969,3.219674587,4.329147339
+Fitness Accessories,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",1.62958496,1.744747249,1.253051758,1.380100727
+Girls' Apparel,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",3.361843462,4.690792098,2.599343061,3.344441414
+Golf Apparel,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.616326144,1.115992407,1.210796356,0.963759959
+Golf Bags & Carts,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100, 'reg_alpha': 0.1, 'reg_lambda': 0.1}",0.068273003,0.61802409,0.06689968,0.45333606
+Golf Balls,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",3.657216132,3.150109843,2.860852718,2.60112834
+Golf Gloves,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",2.951591941,2.261171792,2.191702127,2.017190218
+Golf Shoes,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",1.997791621,4.059256565,1.576417327,3.025014162
+Hockey,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",2.35978685,2.770493871,1.792186618,2.407275677
+Hunting & Shooting,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.912544365,2.393981472,1.468849421,1.729450583
+Indoor/Outdoor Games,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",13.99731692,15.99948405,10.94594002,12.57975388
+Kids' Golf Clubs,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 0.1}",2.381431204,2.282754063,1.923344612,1.680895686
+Lacrosse,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.615428761,1.715933,1.271175385,1.432137966
+Men's Footwear,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",4.573749417,4.953080523,3.679148912,3.502897024
+Men's Golf Clubs,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.636892305,2.537652196,1.269865036,1.99173975
+Shop By Sport,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 0.1}",10.29777224,12.5288656,8.256411552,10.52591228
+Soccer,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.42439014,3.133817364,1.146714449,2.200489044
+Strength Training,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 0.1}",0.17033542,1.2897601,0.13199693,0.874090552
+Tennis & Racquet,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",1.786788361,1.98776988,1.366384506,1.627379179
+Trade-In,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 0.1, 'reg_lambda': 1.0}",2.80516452,1.110594442,2.098306894,0.935996056
+Water Sports,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",3.836573779,5.470492538,3.032533169,4.273335457
+Women's Apparel,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 0.1}",15.07191471,14.54826058,12.0620718,12.0297327
+Women's Golf Clubs,"{'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 50, 'reg_alpha': 1.0, 'reg_lambda': 1.0}",1.001617911,3.545339647,0.798211455,2.548475504
